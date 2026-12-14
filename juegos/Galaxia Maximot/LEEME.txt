@@ -1,0 +1,118 @@
+GALAXIA MAXIMOT - juego de naves para maximotOS
+================================================
+
+QUE NECESITA
+  PortMaster instalado en la consola (viene en maximotOS: Tools -> PortMaster).
+  El juego usa el motor LOVE 11.5 que trae PortMaster.
+
+INSTALAR
+  1. Mete la microSD a la PC.
+  2. En la unidad EASYROMS abre la carpeta "ports".
+  3. Copia ahi DENTRO:
+       - el archivo  "Galaxia Maximot.sh"
+       - la carpeta  "galaxiamaximot"
+     Debe quedar:
+       EASYROMS\ports\Galaxia Maximot.sh
+       EASYROMS\ports\galaxiamaximot\gamedata\main.lua
+  4. Expulsa la microSD, prende la consola.
+  5. Entra a PORTS -> Galaxia Maximot.
+     (Si no aparece: Start -> Actualizar lista de juegos)
+
+CONTROLES
+  Cruceta / stick   mover
+  A                 disparar / aceptar
+  B                 bomba / atras
+  Start             pausa
+  L1 / R1           cambiar de pestana en el menu
+  Select + Start    salir
+
+MENU (pestanas abajo)
+  COFRES    abre cofres con oro o llaves
+  EQUIPO    elige nave, arma, armadura, municion y perk
+  JUGAR     modo infinito o los 10 capitulos (izq/der para elegir)
+  TALENTOS  mejoras para siempre que compras con oro
+  AJUSTES   sonido, como jugar, salir
+  En el menu, B baja a la barra de pestanas; arriba regresa.
+
+MODOS
+  INFINITO   Cada 30 segundos sube la dificultad, pero sueltan mas mejoras.
+             Cada 2 minutos sale un jefe.
+  CAPITULOS  10 planetas. Cada uno tiene oleadas y un jefe al final.
+             Hay 9 jefes distintos (cangrejos, medusas y calaveras de
+             colores) y en el capitulo 10 el JEFE FINAL: el REY ALIEN.
+             A media vida se enfurece: dispara espirales y llama aliados.
+             Al vencerlo ves el final con creditos y desbloqueas la
+             nave secreta CORONA (+3 llaves).
+
+ATAJOS
+  START en cualquier pestana del menu: a jugar directo.
+  Al perder: A reintenta al instante, B regresa al menu.
+  Mantener la cruceta recorre las listas rapido.
+  A durante la animacion del cofre la salta.
+  El menu recuerda el ultimo capitulo que jugaste.
+  Abajo de cada pantalla siempre dice que hace cada boton.
+
+MUSICA
+  Cada parte tiene su musica: menu, batalla, jefes y el final.
+  Se apaga en AJUSTES -> MUSICA.
+
+RECOMPENSAS
+  Al terminar cada partida ganas ORO y EXPERIENCIA DE CUENTA.
+  Cada nivel de cuenta te da 1 LLAVE. Cada jefe tambien da 1 LLAVE.
+
+SUBIR DE NIVEL
+  Ganas experiencia destruyendo aliens, con las gemas moradas y con el
+  tiempo. Al subir de nivel eliges 1 de 3 mejoras:
+  disparo extra, ayudantes, laser, misiles, cadencia, dano, velocidad,
+  iman, vida o escudo.
+
+OBJETOS QUE SUELTAN LOS ALIENS
+  P poder (bala extra)   S escudo   R disparo rapido   B bomba
+  V vida                 X experiencia               gema morada = puntos
+
+COFRES Y RAREZA
+  Tipos de cofre:
+    BRONCE   300 oro    C 70%  B 25%  A 5%
+    PLATA    900 oro    B 55%  A 35%  S 9%  S UNICO 1%
+    DORADO   1 llave    A 50%  S 40%  S UNICO 9%  MITICO 0.8%  CELESTIAL 0.2%
+    MAXIMOT  3 llaves   S 70%  S UNICO 24%  MITICO 4.5%  CELESTIAL 1.3%
+                        DIVINO SS 0.2%
+  Las ARMAS y ARMADURAS tienen 8 rarezas:
+    C  B  A  S  S UNICO  MITICO  CELESTIAL  DIVINO SS (la maxima)
+  Dano del arma:  C x1  B x1.2  A x1.45  S x1.75  S UNICO x2.2
+                  MITICO x2.7  CELESTIAL x3.3  DIVINO SS x4.2
+  Las armaduras tambien mejoran en cada rareza (mas vidas, escudo
+  mas seguido, mas invencibilidad, bombas mas rapido).
+  Cada arma, armadura, municion y perk tiene su propio dibujo en la
+  pestana EQUIPO y al salir de un cofre.
+  Desde S UNICO para arriba se activa su poder especial:
+    ARMAS      Blaster (+2 balas), Disperso (+3 balas),
+               Laser (atraviesa todo), Misiles (explotan)
+    ARMADURAS  Chaleco (vidas extra / +escudo al empezar)
+               Escudo Ion (escudo automatico / dura mas)
+               Capa (mas invencibilidad / esquiva 25% de balas)
+               Nucleo (bombas que se recargan / una cada 15 seg)
+  Si te sale una repetida con menor o igual rareza, juntas fragmentos:
+    hasta S UNICO: 3 repetidos para subir
+    S UNICO -> MITICO: 5     MITICO -> CELESTIAL: 7
+    CELESTIAL -> DIVINO SS: 10
+  Si ya es DIVINO SS te regresan oro.
+  Los cofres tambien dan:
+    NAVES      Maximot, Halcon (rapida), Tortuga (5 vidas),
+               Fenix (doble disparo), Titan (dano x2),
+               Rayo (la mas veloz), Escarabajo (empieza con ayudante),
+               Cometa (disparo super rapido), Fantasma (invisible al
+               golpearla), Dragon (triple disparo), Estrella (iman
+               gigante +20% exp), Pulsar (empieza con laser)
+               + CORONA, la nave secreta del campeon
+    MUNICIONES Normal, Perforante, Explosiva, Helada
+    PERKS      Bombero, Iman, Escudo, Suerte, Revivir, Sabio
+
+TALENTOS (con oro, son para siempre)
+  Ataque +15% dano, Vitalidad +1 vida, Motor +6% velocidad,
+  Iman +10 alcance, Sabiduria +10% exp, Fortuna +10% objetos.
+
+Tu progreso (oro, llaves, equipo, talentos, records) se guarda solo en
+  EASYROMS\ports\galaxiamaximot\conf\
+
+Si no abre: revisa EASYROMS\ports\galaxiamaximot\log.txt

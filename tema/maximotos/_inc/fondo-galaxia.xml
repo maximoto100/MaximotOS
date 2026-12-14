@@ -1,0 +1,15 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system,basic,detailed,video">
+		<image name="fondo"><path>./fondo-galaxia.png</path></image>
+	</view>
+	<view name="system">
+		<text name="marca"><color>ffffff</color></text>
+		<text name="lema"><color>c8b8ff</color></text>
+		<text name="systemInfo"><color>ffffff</color></text>
+		<helpsystem name="help"><textColor>ffffff</textColor><iconColor>ffffff</iconColor></helpsystem>
+	</view>
+	<view name="basic,detailed,video">
+		<helpsystem name="help"><textColor>ffffff</textColor><iconColor>ffffff</iconColor></helpsystem>
+	</view>
+</theme>

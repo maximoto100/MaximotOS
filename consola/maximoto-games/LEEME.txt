@@ -1,0 +1,27 @@
+MAXIMOTO GAMES - la categoria con los juegos que crea Maximoto
+==============================================================
+
+QUE HAY AQUI
+  maximotogames\   -> se copia a la memoria como  EASYROMS\maximotogames\
+                      (Galaxia, Karts y Salto Maximot + gamelist + imagenes)
+  tools\MaximotOS - Instalar Maximoto Games.sh
+                   -> se copia a  EASYROMS\tools\
+                      En la consola: Opciones -> Tools -> "MaximotOS - Instalar Maximoto Games"
+                      Agrega la categoria al menu (una sola vez). Guarda copia del
+                      archivo original como es_systems.cfg.antes-maximoto-games
+  lanzador-plantilla.sh -> base para cada juego nuevo
+
+PARA AGREGAR UN JUEGO NUEVO (ej. "Pesca Maximot")
+  1. Carpeta del juego:  maximotogames\pescamaximot\gamedata\main.lua (y conf.lua)
+                         maximotogames\pescamaximot\pescamaximot.gptk (teclas)
+  2. Copia lanzador-plantilla.sh como  maximotogames\Pesca Maximot.sh
+     y cambia la linea  JUEGO=CARPETA_DEL_JUEGO  por  JUEGO=pescamaximot
+     (el archivo debe quedar con fin de linea LF, no CRLF)
+  3. Captura en  maximotogames\images\pescamaximot.png
+  4. Agrega su bloque <game> en maximotogames\gamelist.xml
+  5. Copia la carpeta maximotogames a EASYROMS (no hay que volver a instalar nada)
+  6. En la consola: Start -> Opciones listas de juego -> Actualizar lista de juegos
+
+NECESITA
+  PortMaster con LOVE 11.5 (Tools -> Install.PortMaster). Si falta, el juego
+  avisa en pantalla en vez de cerrarse sin decir nada.

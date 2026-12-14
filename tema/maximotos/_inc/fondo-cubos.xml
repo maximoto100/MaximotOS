@@ -1,0 +1,15 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system,basic,detailed,video">
+		<image name="fondo"><path>./fondo-cubos.png</path></image>
+	</view>
+	<view name="system">
+		<text name="marca"><color>14161d</color></text>
+		<text name="lema"><color>5b5f70</color></text>
+		<text name="systemInfo"><color>14161d</color></text>
+		<helpsystem name="help"><textColor>14161d</textColor><iconColor>14161d</iconColor></helpsystem>
+	</view>
+	<view name="basic,detailed,video">
+		<helpsystem name="help"><textColor>14161d</textColor><iconColor>14161d</iconColor></helpsystem>
+	</view>
+</theme>

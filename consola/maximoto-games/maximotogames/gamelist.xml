@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<gameList>
+	<game>
+		<path>./Galaxia Maximot.sh</path>
+		<name>Galaxia Infinita</name>
+		<desc>Juego original creado por Maximoto.</desc>
+		<image>./images/galaxiamaximot.png</image>
+		<genre>Naves</genre>
+		<developer>Maximoto100</developer>
+	</game>
+	<game>
+		<path>./Karts Maximot.sh</path>
+		<name>Turbo Karts</name>
+		<desc>Juego original creado por Maximoto.</desc>
+		<image>./images/kartsmaximot.png</image>
+		<genre>Carreras</genre>
+		<developer>Maximoto100</developer>
+	</game>
+	<game>
+		<path>./Salto Maximot.sh</path>
+		<name>Saltabot</name>
+		<desc>Juego original creado por Maximoto.</desc>
+		<image>./images/saltomaximot.png</image>
+		<genre>Plataformas</genre>
+		<developer>Maximoto100</developer>
+	</game>
+	<game>
+		<path>./Excavabot.sh</path>
+		<name>Excavabot</name>
+		<desc>Juego original creado por Maximoto.</desc>
+		<image>./images/excavabot.png</image>
+		<genre>Aventura</genre>
+		<developer>Maximoto100</developer>
+	</game>
+</gameList>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+
+	<view name="system">
+
+		<image name="fondo" extra="true">
+			<pos>0 0</pos><size>1 1</size><zIndex>1</zIndex>
+		</image>
+		<text name="marca" extra="true">
+			<text>maximotOS</text>
+			<pos>0.05 0.04</pos><size>0.6 0.07</size>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.06</fontSize>
+			<color>14161d</color><alignment>left</alignment><zIndex>5</zIndex>
+		</text>
+		<text name="lema" extra="true">
+			<text>Elige una consola</text>
+			<pos>0.05 0.11</pos><size>0.6 0.05</size>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.035</fontSize>
+			<color>5b5f70</color><alignment>left</alignment><zIndex>5</zIndex>
+		</text>
+		<carousel name="systemcarousel">
+			<type>horizontal</type>
+			<pos>0 0.16</pos><size>1 0.56</size>
+			<logoSize>0.8 0.54</logoSize><logoScale>1</logoScale>
+			<maxLogoCount>1</maxLogoCount>
+			<color>00000000</color><zIndex>5</zIndex>
+		</carousel>
+		<text name="nombre_consola" extra="true">
+			<pos>0.04 0.72</pos><size>0.92 0.09</size>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.068</fontSize>
+			<color>14161d</color><alignment>center</alignment><zIndex>6</zIndex>
+		</text>
+		<text name="systemInfo">
+			<pos>0 0.81</pos><size>1 0.06</size>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.042</fontSize>
+			<color>14161d</color><backgroundColor>00000000</backgroundColor>
+			<alignment>center</alignment><zIndex>5</zIndex>
+		</text>
+		<helpsystem name="help">
+			<pos>0.03 0.94</pos>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.03</fontSize>
+			<textColor>3d4150</textColor><iconColor>3d4150</iconColor>
+		</helpsystem>
+	</view>
+
+	<view name="basic,detailed,video">
+
+		<image name="fondo" extra="true">
+			<pos>0 0</pos><size>1 1</size><zIndex>1</zIndex>
+		</image>
+		<image name="panel" extra="true">
+			<pos>0.025 0.025</pos><size>0.56 0.9</size>
+			<path>./_inc/panel.png</path><zIndex>2</zIndex>
+		</image>
+		<textlist name="gamelist">
+			<pos>0.045 0.05</pos><size>0.52 0.85</size>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.036</fontSize>
+			<lineSpacing>1.6</lineSpacing>
+			<selectorColor>5b3fd9</selectorColor><selectedColor>ffffff</selectedColor>
+			<primaryColor>14161d</primaryColor><secondaryColor>5b3fd9</secondaryColor>
+			<alignment>left</alignment><horizontalMargin>0.012</horizontalMargin>
+			<forceUppercase>0</forceUppercase><zIndex>3</zIndex>
+		</textlist>
+		<text name="nombre_juegos" extra="true">
+			<pos>0.61 0.28</pos><size>0.36 0.05</size>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.036</fontSize>
+			<color>14161d</color><alignment>center</alignment><zIndex>4</zIndex>
+		</text>
+		<helpsystem name="help">
+			<pos>0.03 0.945</pos>
+			<fontPath>./_inc/fonts/Cabin-Bold.ttf</fontPath><fontSize>0.028</fontSize>
+			<textColor>3d4150</textColor><iconColor>3d4150</iconColor>
+		</helpsystem>
+	</view>
+
+	<view name="detailed">
+		<image name="md_image">
+			<origin>0.5 0.5</origin><pos>0.79 0.55</pos><maxSize>0.38 0.34</maxSize><zIndex>4</zIndex>
+		</image>
+	</view>
+	<!-- vista con video: solo el video (antes se encimaba con la portada); la portada se muestra
+	     dentro del mismo cuadro mientras el video empieza (showSnapshot) -->
+	<view name="video">
+		<image name="md_image">
+			<pos>2 2</pos><size>0 0</size><visible>false</visible>
+		</image>
+		<video name="md_video">
+			<origin>0.5 0.5</origin><pos>0.79 0.55</pos><maxSize>0.38 0.34</maxSize><zIndex>5</zIndex>
+			<delay>1</delay><showSnapshotNoVideo>true</showSnapshotNoVideo><showSnapshotDelay>true</showSnapshotDelay>
+		</video>
+	</view>
+	<view name="detailed,video">
+		<text name="md_description"><pos>2 2</pos><size>0 0</size></text>
+		<text name="md_lbl_rating, md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_players, md_lbl_lastplayed, md_lbl_playcount">
+			<pos>2 2</pos>
+		</text>
+		<rating name="md_rating"><pos>2 2</pos></rating>
+		<datetime name="md_releasedate, md_lastplayed"><pos>2 2</pos></datetime>
+		<text name="md_developer, md_publisher, md_genre, md_players, md_playcount"><pos>2 2</pos></text>
+	</view>
+
+	<view name="screen">
+		<batteryIndicator name="batteryIndicator">
+			<pos>0.60 0.035</pos><size>0.37 0.05</size><horizontalAlignment>right</horizontalAlignment><color>FFFFFFFF</color><textColor>2A1F3DFF</textColor>
+		</batteryIndicator>
+	</view>
+</theme>

@@ -1,0 +1,61 @@
+SALTO MAXIMOT - juego de plataformas para maximotOS
+===================================================
+
+VOLTIO, un robot grunon, le quito los colores a la ISLA PIXEL.
+Ayuda a MAXI, el robotito, a cruzar 3 mundos hasta la torre de VOLTIO.
+
+QUE NECESITA
+  PortMaster instalado en la consola (seccion 8.1 de la guia).
+  Usa el motor LOVE 11.5 que trae PortMaster, igual que Galaxia Maximot.
+
+INSTALAR
+  COPIAR-A-MICROSD.bat ya lo copia. A mano:
+  1. En la unidad EASYROMS abre la carpeta "ports".
+  2. Copia ahi DENTRO el archivo "Salto Maximot.sh" y la carpeta
+     "saltomaximot". Debe quedar:
+       EASYROMS\ports\Salto Maximot.sh
+       EASYROMS\ports\saltomaximot\gamedata\main.lua
+  3. En la consola: PORTS -> Salto Maximot.
+     (Si no aparece: Start -> Actualizar lista de juegos)
+
+CONTROLES
+  Cruceta / stick   caminar
+  A                 saltar (mantenlo para saltar mas alto)
+  B (o Y)           correr
+  Start             pausa
+  L1 / R1           cambiar de mundo en el mapa
+  Select + Start    salir
+
+LOS 3 MUNDOS (12 niveles)
+  1 PRADERA   colinas, puentes, ranas que saltan y gotas
+  2 CUEVA     lava con bolas de fuego, erizos que pican y drones
+  3 CIELO     islas flotantes: si caes al vacio, regresas a la antena
+  3-4         la torre de VOLTIO: saltale en la cabeza 3 veces.
+              Cuando cae al piso manda ondas: saltalas.
+
+QUE HAY EN CADA NIVEL
+  Chispas      juntalas: con ellas compras colores para MAXI
+  3 Gemas      escondidas en lugares altos o secretos
+  Cristales    golpealos desde abajo: dan chispas. Algunos dan
+               DOBLE SALTO (cohete en la espalda) o ESCUDO
+  Bloques      invisibles: salta en lugares raros y aparecen
+  Resortes     te lanzan muy alto
+  Antenas      tocalas: si pierdes, regresas ahi
+  Portal       arcoiris al final: termina el nivel
+
+ENEMIGOS
+  Gota, Rana y Dron: se pueden pisar.
+  Erizo, bolas de fuego y ondas de VOLTIO: NO se pisan, esquivalos.
+  Si te pegan con DOBLE SALTO o ESCUDO, pierdes el poder y no la vida.
+  No hay vidas que se acaben: si pierdes, regresas a la ultima antena.
+
+COLORES DE MAXI
+  CLASICO gratis, FUEGO 150, MENTA 300, NOCHE 500, ORO 800 chispas.
+  ARCOIRIS: junta las 33 gemas.
+
+Todos los niveles se revisaron con una prueba automatica: se pueden
+terminar y las 33 gemas se pueden alcanzar, sin poderes.
+
+Tu progreso se guarda solo en
+  EASYROMS\ports\saltomaximot\conf\
+Si no abre: revisa EASYROMS\ports\saltomaximot\log.txt

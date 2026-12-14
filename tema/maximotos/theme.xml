@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tema MaximotOS (diseno C, mosaico claro). Fondos fijos, sin animacion, para no calentar la consola. -->
+<theme>
+	<formatVersion>7</formatVersion>
+	<include>./main.xml</include>
+	<subset name="Fondo" displayName="Fondo">
+		<include name="liso" displayName="Liso">./_inc/fondo-liso.xml</include>
+		<include name="flores" displayName="Flores">./_inc/fondo-flores.xml</include>
+		<include name="arcoiris" displayName="Arcoíris">./_inc/fondo-arcoiris.xml</include>
+		<include name="cubos" displayName="Cubos y monedas">./_inc/fondo-cubos.xml</include>
+		<include name="galaxia" displayName="Galaxia">./_inc/fondo-galaxia.xml</include>
+	</subset>
+</theme>

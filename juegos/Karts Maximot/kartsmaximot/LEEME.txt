@@ -1,0 +1,75 @@
+KARTS MAXIMOT - carreras de karts para maximotOS
+================================================
+Juego original: pistas, pilotos, objetos, graficos, musica y sonidos
+estan hechos desde cero con codigo.
+
+QUE NECESITA
+  PortMaster instalado en la consola (viene en maximotOS: Tools -> PortMaster).
+  El juego usa el motor LOVE 11.5 que trae PortMaster.
+
+INSTALAR
+  1. Mete la microSD a la PC.
+  2. En la unidad EASYROMS abre la carpeta "ports".
+  3. Copia ahi DENTRO:
+       - el archivo  "Karts Maximot.sh"
+       - la carpeta  "kartsmaximot"
+     Debe quedar:
+       EASYROMS\ports\Karts Maximot.sh
+       EASYROMS\ports\kartsmaximot\gamedata\main.lua
+  4. Expulsa la microSD, prende la consola.
+  5. Entra a PORTS -> Karts Maximot.
+     (Si no aparece: Start -> Actualizar lista de juegos)
+
+CONTROLES EN LA CONSOLA
+  Cruceta / stick   girar (y moverte en los menus)
+  A                 acelerar / aceptar
+  B                 frenar / atras
+  R1 o Y            derrapar (manten mientras giras)
+  L1 o X            usar objeto
+  Start             pausa
+  Select + Start    salir
+
+CONTROLES EN LA PC
+  W o flecha arriba     acelerar
+  S o flecha abajo      frenar
+  A D o flechas         girar
+  ESPACIO o SHIFT       derrapar
+  E o Q                 usar objeto
+  ENTER o ESC           pausa
+  F11                   pantalla completa
+  En los menus: WASD mover, ESPACIO aceptar, ESC atras.
+
+MODOS
+  GRAN PREMIO    4 carreras por copa. Puntos: 15 12 10 8 6 4 2 1.
+                 Al final ganas ORO, PLATA o BRONCE.
+  CARRERA LIBRE  la pista que quieras contra 7 rivales.
+  CONTRARRELOJ   tu solo con 3 turbos. Se guarda tu record.
+  Dificultad: FACIL, NORMAL o DIFICIL.
+
+COPAS Y PISTAS
+  COPA TURBO     Pradera Maximot, Desierto Dorado, Playa Coco, Bosque Lunar
+  COPA GALAXIA   Volcan Rojo, Pico Nevado, Ciudad Neon, Orbita Maximot
+                 (se abre al ganar cualquier trofeo en la Copa Turbo)
+
+PILOTOS
+  MAXI equilibrado, CHISPA acelera rapidisimo, ROCO pesado y veloz,
+  NUBE gira muy bien, TURBINA veloz, PIXEL suerte con objetos.
+  Secretos: BRASA (oro en Copa Turbo) y ASTRO (oro en Copa Galaxia).
+
+OBJETOS (salen de las cajas de colores)
+  TURBO      empujon de velocidad (a veces vienen 3)
+  ACEITE     lo dejas atras; quien lo pisa da vueltas
+  PLASMA     bola que sale adelante y busca al de enfrente
+  ESCUDO     aguanta un golpe
+  COHETE     te lleva solo a toda velocidad y tumba a los que choques
+  TORMENTA   marea a todos los que van delante de ti
+  Entre mas atras vayas, mejores objetos te tocan.
+
+TRUCOS
+  - Derrape: manten derrapar mientras giras. Las chispas cambian de
+    azul a naranja y a morado. Al soltar sales con turbo.
+  - Arranque turbo: acelera justo cuando sale el numero 1.
+  - Fuera de la pista vas lento y los arboles y rocas te frenan en seco.
+  - En AJUSTES puedes activar ACELERAR SOLO.
+
+El progreso se guarda solo (records, trofeos y pilotos abiertos).

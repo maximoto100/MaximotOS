@@ -1,0 +1,14 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<include>./../theme.xml</include>
+	<view name="system">
+		<image name="logo"><path>./system.png</path></image>
+	</view>
+	<view name="basic,detailed,video">
+		<image name="logo_juegos" extra="true">
+			<origin>0.5 0</origin><pos>0.79 0.035</pos><maxSize>0.36 0.24</maxSize>
+			<path>./system.png</path><zIndex>4</zIndex>
+		</image>
+	</view>
+	<include>./nombre.xml</include>
+</theme>

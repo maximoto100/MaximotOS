@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<text name="nombre_consola" extra="true"><text>Novelas visuales 2</text></text>
+	</view>
+	<view name="basic,detailed,video">
+		<text name="nombre_juegos" extra="true"><text>Novelas visuales 2</text></text>
+	</view>
+</theme>
